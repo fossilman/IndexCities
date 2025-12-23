@@ -1,0 +1,25 @@
+{
+  "name": "geonames-sync",
+  "version": "1.0.0",
+  "description": "同步 Geonames 数据到数据库",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "clear": "node index.js clear"
+  },
+  "keywords": [
+    "geonames",
+    "database",
+    "sync"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cheerio": "^1.0.0-rc.12",
+    "dotenv": "^16.3.1",
+    "mysql2": "^3.6.5"
+  }
+}
+

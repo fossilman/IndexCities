@@ -1,0 +1,1 @@
+http://api.geonames.org/searchJSON?q=London&maxRows=1&username=krame
